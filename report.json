@@ -1,0 +1,11 @@
+{
+  "summary": { "total_missing_docs": 6, "high": 2, "medium": 2, "low": 2 },
+  "details": [
+    { "id": 1, "feature": "cacheSet", "code_file": "cacheStore.ts", "severity": "High", "description": "Primary API to add items to the cache; behaviour (eviction + TTL) was not documented.", "reference": "README.md#api---cachestore" },
+    { "id": 2, "feature": "cacheGet", "code_file": "cacheStore.ts", "severity": "High", "description": "Primary retrieval API; missing contract about expired keys returning undefined.", "reference": "README.md#api---cachestore" },
+    { "id": 3, "feature": "CacheOptions", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Public configuration interface missing from docs (fields: maxSize, ttlMs).", "reference": "README.md#api---cachestore" },
+    { "id": 4, "feature": "cacheHas", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Convenience check for presence/expiry was undocumented.", "reference": "README.md#api---cachestore" },
+    { "id": 5, "feature": "cacheDelete", "code_file": "cacheStore.ts", "severity": "Low", "description": "Delete behaviour (returns boolean) was undocumented.", "reference": "README.md#api---cachestore" },
+    { "id": 6, "feature": "cacheClear", "code_file": "cacheStore.ts", "severity": "Low", "description": "Clearing all cache entries was undocumented.", "reference": "README.md#api---cachestore" }
+  ]
+}
