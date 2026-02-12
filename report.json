@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total_missing_docs": 6,
+    "high": 6,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CacheOptions interface",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for CacheOptions interface",
+      "reference": "#api-reference"
+    },
+    {
+      "id": 2,
+      "feature": "cacheSet function",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for cacheSet function",
+      "reference": "#api-reference"
+    },
+    {
+      "id": 3,
+      "feature": "cacheGet function",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for cacheGet function",
+      "reference": "#api-reference"
+    },
+    {
+      "id": 4,
+      "feature": "cacheDelete function",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for cacheDelete function",
+      "reference": "#api-reference"
+    },
+    {
+      "id": 5,
+      "feature": "cacheClear function",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for cacheClear function",
+      "reference": "#api-reference"
+    },
+    {
+      "id": 6,
+      "feature": "cacheHas function",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "Missing documentation for cacheHas function",
+      "reference": "#api-reference"
+    }
+  ]
+}
