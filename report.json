@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total_missing_docs": 6,
+    "high": 4,
+    "medium": 2,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CacheOptions Interface",
+      "code_file": "cacheStore.ts:3-6",
+      "severity": "High",
+      "description": "TypeScript interface defining cache configuration parameters (maxSize, ttlMs) was completely undocumented in README",
+      "reference": "Lines 3-6 in cacheStore.ts"
+    },
+    {
+      "id": 2,
+      "feature": "cacheSet Function",
+      "code_file": "cacheStore.ts:17-32",
+      "severity": "High",
+      "description": "Primary cache write function with generic type support, LRU eviction policy, and TTL configuration was missing from API documentation",
+      "reference": "Lines 17-32 in cacheStore.ts"
+    },
+    {
+      "id": 3,
+      "feature": "cacheGet Function",
+      "code_file": "cacheStore.ts:37-48",
+      "severity": "High",
+      "description": "Core cache read operation with automatic expired value cleanup was not documented. No usage examples provided",
+      "reference": "Lines 37-48 in cacheStore.ts"
+    },
+    {
+      "id": 4,
+      "feature": "Cache Usage Examples",
+      "code_file": "cacheStore.ts",
+      "severity": "High",
+      "description": "No practical code examples showing how to use the cache module, initialize options, or handle return values",
+      "reference": "Overall module documentation"
+    },
+    {
+      "id": 5,
+      "feature": "cacheDelete Function",
+      "code_file": "cacheStore.ts:51-54",
+      "severity": "Medium",
+      "description": "Utility function for removing specific cache entries by key was not documented in README",
+      "reference": "Lines 51-54 in cacheStore.ts"
+    },
+    {
+      "id": 6,
+      "feature": "cacheHas Function",
+      "code_file": "cacheStore.ts:62-72",
+      "severity": "Medium",
+      "description": "Cache existence check with TTL validation was not documented. Behavior distinction from Map.has() was not explained",
+      "reference": "Lines 62-72 in cacheStore.ts"
+    }
+  ]
+}
