@@ -1,0 +1,11 @@
+{
+  "summary": { "total_missing_docs": 6, "high": 1, "medium": 5, "low": 0 },
+  "details": [
+    { "id": 1, "feature": "README backup missing", "code_file": "README.md", "severity": "High", "description": "No README backup existed before making documentation changes.", "reference": "README_backup.md created as exact copy of original README.md" },
+    { "id": 2, "feature": "CacheOptions interface", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Public interface `CacheOptions` was not documented in README.", "reference": "README.md: 'CacheOptions' section added" },
+    { "id": 3, "feature": "cacheSet function", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Public function `cacheSet` was not documented in README.", "reference": "README.md: 'cacheSet' documented with examples and behaviour notes" },
+    { "id": 4, "feature": "cacheGet function", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Public function `cacheGet` was not documented in README.", "reference": "README.md: 'cacheGet' documented" },
+    { "id": 5, "feature": "cacheDelete, cacheClear, cacheHas", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Public utility functions were not documented in README.", "reference": "README.md: 'cacheDelete', 'cacheClear', 'cacheHas' documented" },
+    { "id": 6, "feature": "Eviction & TTL behaviour", "code_file": "cacheStore.ts", "severity": "Medium", "description": "Eviction policy and TTL semantics were not described in the README.", "reference": "README.md: 'Behavioural notes' section added" }
+  ]
+}
